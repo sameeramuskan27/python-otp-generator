@@ -1,0 +1,31 @@
+# Simple OTP Generator using Python
+
+import random
+
+
+# Function to generate OTP
+def generate_otp():
+
+    otp = ""
+
+    # Loop to generate 6-digit OTP
+    for i in range(6):
+        otp += str(random.randint(0, 9))
+
+    return otp
+
+
+# Main Program
+while True:
+
+    print("\n===== OTP GENERATOR =====")
+
+    otp = generate_otp()
+
+    print("Generated OTP:", otp)
+
+    choice = input("\nGenerate Again? (yes/no): ")
+
+    if choice.lower() != "yes":
+        print("\nThank You!")
+        break
